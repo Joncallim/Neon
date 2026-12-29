@@ -15,7 +15,7 @@ let package = Package(
 		.library(name: "Neon", targets: ["Neon"]),
 	],
 	dependencies: [
-		.package(url: "https://github.com/Joncallim/SwiftTreeSitter", revision: "7cf83c59f1d7b6fdbd6ae3b0e212c9824fbf103d"),
+		.package(url: "https://github.com/Joncallim/SwiftTreeSitter", revision: "20472eedac08e56edc53a214a3789963d1bd84a0"),
 		.package(url: "https://github.com/ChimeHQ/Rearrange", from: "2.0.0"),
 	],
 	targets: [

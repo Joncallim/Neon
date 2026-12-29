@@ -1,5 +1,5 @@
 {
-  "originHash" : "3fe726102ee165e4dd45fdc915f4761288d6269c07e2f530771fd96e6f6e7146",
+  "originHash" : "f79b533d4f07ecfe2818f587e998bc091f7ff24b8d03310d0185e9c427b36282",
   "pins" : [
     {
       "identity" : "rearrange",
@@ -13,19 +13,17 @@
     {
       "identity" : "swifttreesitter",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ChimeHQ/SwiftTreeSitter",
+      "location" : "https://github.com/Joncallim/SwiftTreeSitter",
       "state" : {
-        "branch" : "main",
-        "revision" : "39236f7952042976ebfd472db6441ca7ab05efbd"
+        "revision" : "20472eedac08e56edc53a214a3789963d1bd84a0"
       }
     },
     {
       "identity" : "tree-sitter",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/tree-sitter/tree-sitter",
+      "location" : "https://github.com/Joncallim/tree-sitter",
       "state" : {
-        "revision" : "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406",
-        "version" : "0.25.10"
+        "revision" : "1884982a418525e2e251ba331da929fccd354f3f"
       }
     }
   ],
